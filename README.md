@@ -3,11 +3,9 @@
  ![](https://komarev.com/ghpvc/?username=fleshwater&color=000000&style=plastic&label=>__<)
 
  <p align="center">
-<img width="275" src="https://i.imgur.com/MGsot5e.png" />
+<img width="375" src="https://i.imgur.com/mDw9Rcc.png"(https://github.com/thedesires) />
 </p>
-
-<a href="https://fluffle.cc/nicebassbro">info</a>
-
+<a href="https://fluffle.cc/nicebassbro">me</a>
 
  <p align="center">
   <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=wylx5vdcazqpszp1esxr66mf8&redirect=true">
