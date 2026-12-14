@@ -9,7 +9,7 @@
 </a> <a href="https://github.com/thedesires">
   <img src="https://i.imgur.com/mDw9Rcc.png" width="375" alt="art creds"></p>
 
-  <sub> look at my capts dawg we not placing in regionals
+  <sub> kristina bogic x elise zakaria realness
 
  
  <p align="center">
